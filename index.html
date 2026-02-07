@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="EstateHub India — verified homes for buy & rent. Search by city/locality, type and budget. Schedule same-day tours." />
+    <title>EstateHub India — Buy & Rent Verified Homes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+<!-- Header -->
+<header class="header" id="top">
+    <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="EstateHub home">
+            <span class="brand__mark" aria-hidden="true">EH</span>
+            <span class="brand__text">EstateHub <span class="brand__sub">India</span></span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Primary">
+            <a class="nav__link" href="#listings">Listings</a>
+            <a class="nav__link" href="#how">How it works</a>
+            <a class="nav__link" href="#reviews">Testimonials</a>
+            <a class="nav__link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header__actions">
+            <button class="btn btn--ghost" id="themeBtn" type="button" aria-label="Toggle theme">Theme</button>
+            <a class="btn btn--primary" href="#listings">Explore</a>
+
+            <button class="hamburger" id="hamburger" type="button"
+                    aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile" id="mobileMenu" hidden>
+        <div class="container mobile__inner">
+            <a class="mobile__link" href="#listings">Listings</a>
+            <a class="mobile__link" href="#how">How it works</a>
+            <a class="mobile__link" href="#reviews">Testimonials</a>
+            <a class="mobile__link" href="#contact">Contact</a>
+            <div class="mobile__divider"></div>
+            <button class="btn btn--ghost w100" id="themeBtnMobile" type="button">Theme</button>
+            <a class="btn btn--primary w100" href="#listings">Explore</a>
+        </div>
+    </div>
+</header>
+
+<!-- Hero -->
+<main>
+    <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+            <div class="hero__grid">
+                <div class="hero__copy">
+                    <div class="pill hero__pill">
+                        <span class="dot dot--gold" aria-hidden="true"></span>
+                        Trusted by <strong>2,500+</strong> verified property listings
+                    </div>
+
+                    <h1 class="h1">
+                        Find verified homes in India — <span class="grad">Buy</span> or <span class="grad2">Rent</span>
+                    </h1>
+
+                    <p class="lead">
+                        Search by city/locality, property type and budget. Get <strong>same‑day tour confirmations</strong> and RERA‑friendly guidance.
+                    </p>
+
+                    <!-- Mode Toggle -->
+                    <div class="mode" role="group" aria-label="Buy and rent toggle">
+                        <button class="mode__btn is-active" type="button" data-mode="all" aria-pressed="true">Buy & Rent</button>
+                        <button class="mode__btn" type="button" data-mode="buy" aria-pressed="false">Buy</button>
+                        <button class="mode__btn" type="button" data-mode="rent" aria-pressed="false">Rent</button>
+                    </div>
+
+                    <!-- Search -->
+                    <form class="search" id="searchForm" autocomplete="off">
+                        <div class="search__row">
+                            <label class="field">
+                                <span class="field__label">City / Locality</span>
+                                <input class="field__input" id="qLocation" name="location" placeholder="e.g., Andheri West, Mumbai" />
+                            </label>
+
+                            <label class="field">
+                                <span class="field__label">Property type</span>
+                                <select class="field__input" id="qType" name="type">
+                                    <option value="any">Any</option>
+                                    <option value="apartment">Apartment</option>
+                                    <option value="house">Independent House</option>
+                                    <option value="villa">Villa</option>
+                                </select>
+                            </label>
+
+                            <label class="field">
+                                <span class="field__label" id="budgetLabel">Budget</span>
+                                <select class="field__input" id="qBudget" name="budget">
+                                    <option value="any">Any</option>
+                                    <option value="3000000">₹30 Lakh</option>
+                                    <option value="6000000">₹60 Lakh</option>
+                                    <option value="10000000">₹1 Cr</option>
+                                    <option value="20000000">₹2 Cr</option>
+                                    <option value="50000000">₹5 Cr</option>
+                                </select>
+                            </label>
+                        </div>
+
+                        <div class="search__actions">
+                            <button class="btn btn--primary" type="submit">Search</button>
+                            <button class="btn btn--ghost" id="resetBtn" type="button">Reset</button>
+                            <button class="btn btn--soft" id="openTourBtn" type="button">Request a callback</button>
+                            <p class="search__note" aria-live="polite">
+                                Rating <strong>4.7/5</strong> • Same‑day tour confirmation
+                            </p>
+                        </div>
+                    </form>
+
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat__num">2,500+</div>
+                            <div class="stat__label">Verified properties</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__num">4.7/5</div>
+                            <div class="stat__label">User rating</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__num">Same day</div>
+                            <div class="stat__label">Tour confirmation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right hero card -->
+                <aside class="hero__card glass">
+                    <div class="mini">
+                        <img class="mini__img"
+                             src="https://images.pexels.com/photos/7534270/pexels-photo-7534270.jpeg?auto=compress&cs=tinysrgb&w=200"
+                             alt="Modern apartment interior"
+                             loading="lazy"
+                             width="76"
+                             height="76" />
+                        <div class="mini__body">
+                            <div class="mini__title">Today’s top pick</div>
+                            <div class="mini__sub">2BHK near Metro • Mumbai</div>
+                        </div>
+                        <div class="badge">RERA</div>
+                    </div>
+
+                    <div class="hero__cardMedia">
+                        <img
+                                src="https://images.pexels.com/photos/13752348/pexels-photo-13752348.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                                alt="Premium villa exterior"
+                                loading="lazy"
+                                width="1200"
+                                height="800"
+                        />
+                    </div>
+
+                    <div class="hero__cardMeta">
+                        <div class="price">₹1.15 Cr</div>
+                        <div class="meta">Andheri West, Mumbai • 2 Bed • 2 Bath</div>
+                    </div>
+
+                    <div class="hero__cardActions">
+                        <a class="btn btn--primary" href="#listings">View listings</a>
+                        <button class="btn btn--ghost" type="button" id="scrollToHow">How it works</button>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="section" id="listings">
+        <div class="container">
+            <div class="section__head">
+                <div>
+                    <h2 class="h2">Featured properties</h2>
+                    <p class="muted">Hand‑picked listings across Mumbai, Bengaluru, Hyderabad, Delhi NCR, Chennai and Pune.</p>
+                </div>
+
+                <div class="chips" role="tablist" aria-label="Quick filters">
+                    <button class="chip is-active" type="button" data-type="all">All</button>
+                    <button class="chip" type="button" data-type="apartment">Apartments</button>
+                    <button class="chip" type="button" data-type="house">Houses</button>
+                    <button class="chip" type="button" data-type="villa">Villas</button>
+                </div>
+            </div>
+
+            <div class="results">
+                <p class="results__count" id="resultsCount" aria-live="polite">Showing 0 listings</p>
+            </div>
+
+            <!-- JS renders cards here -->
+            <div class="grid" id="listingGrid" aria-label="Property listings"></div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section--alt" id="how">
+        <div class="container">
+            <div class="section__head">
+                <div>
+                    <h2 class="h2">How it works</h2>
+                    <p class="muted">From shortlist to site visit — in a few clicks.</p>
+                </div>
+            </div>
+
+            <div class="steps">
+                <div class="step glass">
+                    <div class="step__icon">1</div>
+                    <h3 class="h3">Search & shortlist</h3>
+                    <p class="muted">Filter by location, type and budget in INR. Save your favourites.</p>
+                </div>
+                <div class="step glass">
+                    <div class="step__icon">2</div>
+                    <h3 class="h3">Schedule a visit</h3>
+                    <p class="muted">Get same‑day tour confirmations with guided visits.</p>
+                </div>
+                <div class="step glass">
+                    <div class="step__icon">3</div>
+                    <h3 class="h3">Move with confidence</h3>
+                    <p class="muted">RERA‑friendly guidance, documentation checklist and loan support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="reviews">
+        <div class="container">
+            <div class="section__head">
+                <div>
+                    <h2 class="h2">Testimonials</h2>
+                    <p class="muted">Real stories from buyers and renters across India.</p>
+                </div>
+                <div class="carousel__hint muted small"></div>
+            </div>
+
+            <div class="testimonials" id="testimonialsTrack" aria-label="Testimonials carousel">
+                <article class="tcard glass">
+                    <img class="avatar"
+                         src="https://images.pexels.com/photos/15602469/pexels-photo-15602469.jpeg?auto=compress&cs=tinysrgb&w=200"
+                         alt="Profile photo of Ananya"
+                         loading="lazy" width="44" height="44" />
+                    <div class="tcard__body">
+                        <p class="tcard__text">“We found a 2BHK in Andheri West within our budget. The site visit was confirmed the same day.”</p>
+                        <div class="tcard__footer">
+                            <strong>Ananya</strong><span class="muted"> • Mumbai (Buyer)</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tcard glass">
+                    <img class="avatar"
+                         src="https://images.pexels.com/photos/7562179/pexels-photo-7562179.jpeg?auto=compress&cs=tinysrgb&w=200"
+                         alt="Profile photo of Karthik"
+                         loading="lazy" width="44" height="44" />
+                    <div class="tcard__body">
+                        <p class="tcard__text">“The rent filters were super helpful. We shortlisted 3 places in Whitefield and closed fast.”</p>
+                        <div class="tcard__footer">
+                            <strong>Karthik</strong><span class="muted"> • Bengaluru (Renter)</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tcard glass">
+                    <img class="avatar"
+                         src="https://images.pexels.com/photos/7277454/pexels-photo-7277454.jpeg?auto=compress&cs=tinysrgb&w=200"
+                         alt="Profile photo of Meera"
+                         loading="lazy" width="44" height="44" />
+                    <div class="tcard__body">
+                        <p class="tcard__text">“Loved the guided visit and paperwork checklist. Made the whole process stress‑free.”</p>
+                        <div class="tcard__footer">
+                            <strong>Meera</strong><span class="muted"> • Hyderabad (Buyer)</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tcard glass">
+                    <img class="avatar"
+                         src="https://images.pexels.com/photos/4307869/pexels-photo-4307869.jpeg?auto=compress&cs=tinysrgb&w=200"
+                         alt="Profile photo of Arjun"
+                         loading="lazy" width="44" height="44" />
+                    <div class="tcard__body">
+                        <p class="tcard__text">“Transparent pricing and verified listings. We found a high‑rise 2BHK in Delhi NCR quickly.”</p>
+                        <div class="tcard__footer">
+                            <strong>Arjun</strong><span class="muted"> • Delhi NCR (Renter)</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA + Formspree integrated -->
+    <section class="section section--alt" id="contact">
+        <div class="container">
+            <div class="cta">
+                <div class="cta__inner">
+                    <!-- Left -->
+                    <div class="cta__card glass">
+                        <h2 class="h2">Property alerts</h2>
+                        <p class="muted">
+                            Get new matching listings in Mumbai, Bengaluru, Hyderabad, Delhi NCR, Chennai, Pune — straight to your inbox.
+                        </p>
+
+                        <!-- Formspree #1 -->
+                        <form class="ctaForm" action="https://formspree.io/f/xwvnkkyq" method="POST">
+                            <div class="ctaForm__grid">
+                                <label class="field">
+                                    <span class="field__label">Your name</span>
+                                    <input class="field__input" type="text" name="name" placeholder="Rahul Sharma" required>
+                                </label>
+
+                                <label class="field">
+                                    <span class="field__label">Your email</span>
+                                    <input class="field__input" type="email" name="email" placeholder="you@gmail.com" required>
+                                </label>
+
+                                <label class="field">
+                                    <span class="field__label">Your phone</span>
+                                    <input class="field__input" type="tel" name="phone" placeholder="+91 98XXXXXXXX" required>
+                                </label>
+
+                                <label class="field ctaForm__full">
+                                    <span class="field__label">Your message</span>
+                                    <textarea class="field__input" name="message" rows="3" placeholder="City, budget, 2BHK/3BHK, buy/rent..."></textarea>
+                                </label>
+
+                                <input type="hidden" name="source" value="EstateHub India - Property Alerts CTA" />
+                            </div>
+
+                            <div class="ctaForm__actions">
+                                <button class="btn btn--primary" type="submit">Subscribe</button>
+                                <p class="muted small">By subscribing, you agree to receive property alerts.</p>
+                            </div>
+                        </form>
+
+                        <div class="cta__media">
+                            <img
+                                    src="https://images.pexels.com/photos/7642008/pexels-photo-7642008.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                                    alt="Real estate agent handing keys to a buyer"
+                                    loading="lazy"
+                                    width="1200"
+                                    height="800"
+                            />
+                        </div>
+                    </div>
+
+                    <!-- Right -->
+                    <aside class="cta__panel glass">
+                        <div class="pill">
+                            <span class="dot dot--blue" aria-hidden="true"></span>
+                            Guided visits • Verified options
+                        </div>
+
+                        <h3 class="h3">Need help shortlisting?</h3>
+                        <p class="muted">Tell us your city and budget — we’ll share verified options for Buy or Rent.</p>
+
+                        <div class="cta__tags">
+                            <span class="tag">Buy</span>
+                            <span class="tag">Rent</span>
+                            <span class="tag">Verified</span>
+                        </div>
+
+                        <button class="btn btn--soft" id="openTourBtn3" type="button">Talk to an agent</button>
+
+                        <div class="cta__list" aria-label="Included support">
+                            <div class="cta__item">RERA-friendly guidance</div>
+                            <div class="cta__item">Site visit scheduling</div>
+                            <div class="cta__item">Loan & documentation checklist</div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer (FIXED) -->
+<footer class="footer">
+    <div class="container footer__inner">
+        <div class="footer__left">
+            <div class="brand brand--small">
+                <span class="brand__mark" aria-hidden="true">EH</span>
+                <span class="brand__text">EstateHub <span class="brand__sub">India</span></span>
+            </div>
+            <p class="muted small">India’s Trusted Property Partner</p>
+        </div>
+
+        <div class="footer__right">
+            <a href="#top" class="footer__link">Back to top</a>
+            <a href="#listings" class="footer__link">Listings</a>
+            <a href="#reviews" class="footer__link">Testimonials</a>
+            <a href="#contact" class="footer__link">Contact</a>
+        </div>
+    </div>
+
+    <div class="container footer__bottom">
+        <p class="muted small">© <span id="year"></span> EstateHub India</p>
+    </div>
+</footer>
+
+<!-- Callback Modal (Formspree #2 integrated) -->
+<div class="modal" id="tourModal" role="dialog" aria-modal="true" aria-labelledby="tourTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close="true"></div>
+
+    <div class="modal__panel" role="document">
+        <div class="modal__head">
+            <h3 class="h3" id="tourTitle">Request a Callback / Schedule Tour</h3>
+            <button class="iconBtn" type="button" aria-label="Close" data-close="true">×</button>
+        </div>
+
+        <form
+                class="modal__form"
+                id="tourForm"
+                action="https://formspree.io/f/mwvnkldb"
+                method="POST"
+        >
+            <div class="modal__grid">
+                <label class="field">
+                    <span class="field__label">Your name</span>
+                    <input class="field__input" type="text" name="name" placeholder="Rahul Sharma" required>
+                </label>
+                <label class="field">
+                    <span class="field__label">Phone</span>
+                    <input class="field__input" type="tel" name="phone" inputmode="tel" autocomplete="tel"
+                           placeholder="+91 98XXXXXXXX" required />
+                </label>
+
+                <label class="field">
+                    <span class="field__label">Email</span>
+                    <input class="field__input" type="email" name="email" autocomplete="email"
+                           placeholder="you@gmail.com" required />
+                </label>
+
+                <label class="field" style="grid-column: 1 / -1;">
+                    <span class="field__label">Message</span>
+                    <textarea class="field__input" name="message" rows="3"
+                              placeholder="City, locality, budget, Buy/Rent, BHK, preferred time..." required></textarea>
+                </label>
+
+                <input type="hidden" name="source" value="EstateHub India - Callback/Tour Modal" />
+            </div>
+
+            <div class="modal__actions">
+                <button class="btn btn--primary" type="submit">Send</button>
+                <button class="btn btn--ghost" type="button" data-close="true">Cancel</button>
+            </div>
+
+            <p class="muted small" id="tourStatus" aria-live="polite"></p>
+        </form>
+    </div>
+</div>
+
+<!-- Lightbox (Property image full view) -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <div class="lightbox__backdrop" data-lb-close="true"></div>
+    <div class="lightbox__panel" role="document">
+        <button class="lightbox__close" type="button" aria-label="Close image" data-lb-close="true">×</button>
+        <img id="lightboxImg" class="lightbox__img" alt="Property image preview" />
+        <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
